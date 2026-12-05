@@ -53,6 +53,15 @@ The commands below use `python` in the activated macOS/Linux environment. On Win
 
 ## Reproduce an individual task
 
+> Quick start: reproduce any one task
+>
+> 1. Clone this repository, or select **Code → Download ZIP** on GitHub and extract it. Open a terminal in the folder containing `README.md` and `requirements.txt`.
+> 2. On macOS or Linux, run `python3 -m venv .venv`, `. .venv/bin/activate`, and `python -m pip install -r requirements.txt`. On Windows, run `py -3 -m venv .venv`, then `.venv\Scripts\python.exe -m pip install -r requirements.txt`.
+> 3. Run just the command for the task you want to check: `python task1_vi.py`, `python task2_pi.py`, or `python task3_mc.py`. On Windows, replace `python` with `.venv\Scripts\python.exe`. You do not need to run `market.py` or another task first, or install Tectonic.
+> 4. Open the generated files in `results/` and compare the figure and, where applicable, the table rows with the submitted report. The table below lists the exact filenames.
+>
+> If no plot appears in the VS Code terminal, open the generated PDF in `results/`; inline display is optional and requires `terminal.integrated.enableImages`.
+
 | Experiment | Command | Files generated in `results/` |
 |---|---|---|
 | Task 1: VI | `python task1_vi.py` | `vi.json`, `value_iteration.pdf` |
